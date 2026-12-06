@@ -4,24 +4,10 @@
   "season": "Fall 2026",
   "dclUrl": "https://www.dallascricket.org/team/308/schedules",
   "totalMatches": 36,
-  "upcomingCount": 3,
-  "completedCount": 33,
-  "updatedAt": "2026-11-21T18:23:01.122Z",
+  "upcomingCount": 2,
+  "completedCount": 34,
+  "updatedAt": "2026-12-06T22:08:48.756Z",
   "matches": [
-    {
-      "id": 6540,
-      "opponent": "Warriors Cricket Club",
-      "date": "Dec 6, 2026",
-      "time": "9:00 AM",
-      "venue": "Denton Cricket Ground 1",
-      "status": "upcoming",
-      "type": "DLCL Spring T20 Tournament 2027",
-      "season": "Other",
-      "result": "Upcoming Fixture",
-      "dclUrl": "https://www.dallascricket.org/team/308/schedules",
-      "scorecardUrl": "https://www.dallascricket.org/match/6540/scorecard-view",
-      "rawDate": "2026-12-06T09:00:00"
-    },
     {
       "id": 6613,
       "opponent": "Texas Rebels Cricket Club",
@@ -49,6 +35,24 @@
       "dclUrl": "https://www.dallascricket.org/team/308/schedules",
       "scorecardUrl": "https://www.dallascricket.org/match/6626/scorecard-view",
       "rawDate": "2026-12-20T08:00:00"
+    },
+    {
+      "id": 6540,
+      "opponent": "Warriors Cricket Club",
+      "date": "Dec 6, 2026",
+      "time": "9:00 AM",
+      "venue": "Denton Cricket Ground 1",
+      "status": "completed",
+      "type": "DLCL Spring T20 Tournament 2027",
+      "season": "Other",
+      "ourScore": "96",
+      "ourWickets": "10",
+      "oppScore": "100",
+      "oppWickets": "1",
+      "result": "Warriors Cricket Club   won by 9 wickets",
+      "dclUrl": "https://www.dallascricket.org/team/308/schedules",
+      "scorecardUrl": "https://www.dallascricket.org/match/6540/scorecard-view",
+      "rawDate": "2026-12-06T09:00:00"
     },
     {
       "id": 6461,
