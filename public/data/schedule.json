@@ -6,7 +6,7 @@
   "totalMatches": 36,
   "upcomingCount": 2,
   "completedCount": 34,
-  "updatedAt": "2026-12-06T22:08:48.756Z",
+  "updatedAt": "2026-12-09T02:58:46.456Z",
   "matches": [
     {
       "id": 6613,
@@ -49,7 +49,7 @@
       "ourWickets": "10",
       "oppScore": "100",
       "oppWickets": "1",
-      "result": "Warriors Cricket Club   won by 9 wickets",
+      "result": "Warriors Cricket Club is won by 9 wickets.",
       "dclUrl": "https://www.dallascricket.org/team/308/schedules",
       "scorecardUrl": "https://www.dallascricket.org/match/6540/scorecard-view",
       "rawDate": "2026-12-06T09:00:00"
